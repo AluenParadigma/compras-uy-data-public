@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T18:37:26.531800+00:00",
+  "generated_at": "2026-11-29T19:03:26.119845+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
-  "total_records": 783,
+  "total_records": 782,
   "data": [
     {
       "id": "i500874",
@@ -18832,28 +18832,6 @@
       ],
       "semantic_text": "PFI - Comparación de precios 52026/2026 Ministerio de Ganadería, Agricultura y Pesca | Dirección General de Secretaría | TABLET PC",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1385746"
-    },
-    {
-      "id": "i506618",
-      "titulo": "Compra Directa D201317/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "23/11/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "28/11/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i506618.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i506618_2.PDF"
-        }
-      ],
-      "semantic_text": "Compra Directa D201317/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i506618"
     },
     {
       "id": "i506620",
