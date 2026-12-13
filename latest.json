@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:49:57.699401+00:00",
+  "generated_at": "2026-12-13T02:23:46.828346+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
@@ -5283,28 +5283,6 @@
       ],
       "semantic_text": "Compra Directa D197678/2026 Intendencia de Montevideo | Intendencia de Montevideo",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508424"
-    },
-    {
-      "id": "i508422",
-      "titulo": "Compra Directa D202591/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "10/12/2026 13:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "12/12/2026 08:00",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i508422.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i508422_2.PDF"
-        }
-      ],
-      "semantic_text": "Compra Directa D202591/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508422"
     },
     {
       "id": "i508423",
@@ -14192,74 +14170,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1392970"
     },
     {
-      "id": "1393505",
-      "titulo": "Licitación Abreviada 27631/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
-      "objeto": "",
-      "fecha_publicacion": "08/12/2026 23:35",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "18/12/2026 10:00",
-      "acto_apertura": "18/12/2026 10:00",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "REPARACION DE VEREDA",
-          "codigo_articulo": "15225"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1393505.pdf"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_2.pdf"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 1",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_1.pdf"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 0",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_0.xls"
-        }
-      ],
-      "semantic_text": "Licitación Abreviada 27631/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | REPARACION DE VEREDA",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393505"
-    },
-    {
-      "id": "1393504",
-      "titulo": "Licitación Abreviada 27630/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
-      "objeto": "",
-      "fecha_publicacion": "08/12/2026 23:35",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "18/12/2026 11:00",
-      "acto_apertura": "18/12/2026 11:00",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "REPARACION DE VEREDA",
-          "codigo_articulo": "15225"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1393504.pdf"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 0",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393504_0.xls"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 1",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393504_1.pdf"
-        }
-      ],
-      "semantic_text": "Licitación Abreviada 27630/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | REPARACION DE VEREDA",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393504"
-    },
-    {
       "id": "i508234",
       "titulo": "Concesión D201733/2026 Intendencia de Montevideo | Intendencia de Montevideo",
       "objeto": "",
@@ -14849,51 +14759,6 @@
       ],
       "semantic_text": "Licitación Abreviada 27770/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | LIMPIEZA DE PREDIO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1388435"
-    },
-    {
-      "id": "1384079",
-      "titulo": "Licitación Pública 26892/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
-      "objeto": "",
-      "fecha_publicacion": "05/11/2026 15:05",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "16/12/2026 11:00",
-      "acto_apertura": "16/12/2026 11:00",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "TENDIDO DE RED DE AGUA (ABASTECIMIENTO)",
-          "codigo_articulo": "66461"
-        },
-        {
-          "numero": "2",
-          "descripcion": "SUSTITUCION DE CONEXIONES DE AGUA",
-          "codigo_articulo": "119349"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1384079.doc"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 3",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_3.doc"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_2.doc"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 1",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_1.doc"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 0",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_0.doc"
-        }
-      ],
-      "semantic_text": "Licitación Pública 26892/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | TENDIDO DE RED DE AGUA (ABASTECIMIENTO) | SUSTITUCION DE CONEXIONES DE AGUA",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1384079"
     },
     {
       "id": "1393427",
@@ -24665,34 +24530,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507292"
     },
     {
-      "id": "1390407",
-      "titulo": "Venta/Arrendamiento por Remate 2243/2026 Administración Nacional de Usinas y Trasmisiones Eléctricas | Administración Nacional de Usinas y Trasmisiones Eléctricas",
-      "objeto": "",
-      "fecha_publicacion": "27/11/2026 17:20",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "12/12/2026 10:00",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "MATERIALES VARIOS EN DESUSO",
-          "codigo_articulo": "74778"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pedido_1390407.7z"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 0",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1390407_0.pdf"
-        }
-      ],
-      "semantic_text": "Venta/Arrendamiento por Remate 2243/2026 Administración Nacional de Usinas y Trasmisiones Eléctricas | Administración Nacional de Usinas y Trasmisiones Eléctricas | MATERIALES VARIOS EN DESUSO",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1390407"
-    },
-    {
       "id": "1390752",
       "titulo": "Licitación Abreviada 19/2026 Universidad de la República | Centro Universitario Regional Litoral Norte",
       "objeto": "",
@@ -25670,6 +25507,171 @@
       ],
       "semantic_text": "Licitación Abreviada 3/2026 Ministerio de Transporte y Obras Públicas | Despacho de la Secretaría Estado y Oficinas Dependientes | EXTENSION DE GARANTIA DE HARDWARE | MANTENIMIENTO DE HARDWARE",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1373663"
+    },
+    {
+      "id": "1393505",
+      "titulo": "Licitación Abreviada 27631/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "08/12/2026 23:35",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "18/12/2026 10:00",
+      "acto_apertura": "18/12/2026 10:00",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "REPARACION DE VEREDA",
+          "codigo_articulo": "15225"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1393505.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 3",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_3.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_2.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 1",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_1.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 0",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393505_0.xls"
+        }
+      ],
+      "semantic_text": "Licitación Abreviada 27631/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | REPARACION DE VEREDA",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393505"
+    },
+    {
+      "id": "1393504",
+      "titulo": "Licitación Abreviada 27630/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "08/12/2026 23:35",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "18/12/2026 11:00",
+      "acto_apertura": "18/12/2026 11:00",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "REPARACION DE VEREDA",
+          "codigo_articulo": "15225"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1393504.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393504_2.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 0",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393504_0.xls"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 1",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1393504_1.pdf"
+        }
+      ],
+      "semantic_text": "Licitación Abreviada 27630/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | REPARACION DE VEREDA",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393504"
+    },
+    {
+      "id": "i508578",
+      "titulo": "Compra Directa 2448/2026 Intendencia de Canelones | Intendencia de Canelones",
+      "objeto": "",
+      "fecha_publicacion": "12/12/2026 13:28",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "17/12/2026 13:45",
+      "acto_apertura": "",
+      "items": [],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i508578.pdf"
+        }
+      ],
+      "semantic_text": "Compra Directa 2448/2026 Intendencia de Canelones | Intendencia de Canelones",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508578"
+    },
+    {
+      "id": "i508577",
+      "titulo": "Compra Directa 2441/2026 Intendencia de Canelones | Intendencia de Canelones",
+      "objeto": "",
+      "fecha_publicacion": "12/12/2026 12:30",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "17/12/2026 12:30",
+      "acto_apertura": "",
+      "items": [],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i508577.pdf"
+        }
+      ],
+      "semantic_text": "Compra Directa 2441/2026 Intendencia de Canelones | Intendencia de Canelones",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508577"
+    },
+    {
+      "id": "1384079",
+      "titulo": "Licitación Pública 26892/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "05/11/2026 15:05",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "16/12/2026 11:00",
+      "acto_apertura": "16/12/2026 11:00",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "TENDIDO DE RED DE AGUA (ABASTECIMIENTO)",
+          "codigo_articulo": "66461"
+        },
+        {
+          "numero": "2",
+          "descripcion": "SUSTITUCION DE CONEXIONES DE AGUA",
+          "codigo_articulo": "119349"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1384079.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 4",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_4.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 5",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_5.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 3",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_3.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_2.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 1",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_1.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 0",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1384079_0.doc"
+        }
+      ],
+      "semantic_text": "Licitación Pública 26892/2026 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | TENDIDO DE RED DE AGUA (ABASTECIMIENTO) | SUSTITUCION DE CONEXIONES DE AGUA",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1384079"
     },
     {
       "id": "1394670",
