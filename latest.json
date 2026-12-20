@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:46:29.299920+00:00",
+  "generated_at": "2026-12-20T15:57:08.315063+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
@@ -10970,6 +10970,226 @@
           "numero": "45",
           "descripcion": "HELADERA FAMILIAR",
           "codigo_articulo": "4511"
+        },
+        {
+          "numero": "46",
+          "descripcion": "HELADERA FAMILIAR",
+          "codigo_articulo": "4511"
+        },
+        {
+          "numero": "47",
+          "descripcion": "HELADERA FRIGOBAR",
+          "codigo_articulo": "7115"
+        },
+        {
+          "numero": "48",
+          "descripcion": "HELADERA FRIGOBAR",
+          "codigo_articulo": "7115"
+        },
+        {
+          "numero": "49",
+          "descripcion": "HELADERA VITRINA",
+          "codigo_articulo": "61448"
+        },
+        {
+          "numero": "50",
+          "descripcion": "HELADERA VITRINA",
+          "codigo_articulo": "61448"
+        },
+        {
+          "numero": "51",
+          "descripcion": "HELADERA VITRINA",
+          "codigo_articulo": "61448"
+        },
+        {
+          "numero": "52",
+          "descripcion": "HORNO ELECTRICO",
+          "codigo_articulo": "6836"
+        },
+        {
+          "numero": "53",
+          "descripcion": "HORNO ELECTRICO",
+          "codigo_articulo": "6836"
+        },
+        {
+          "numero": "54",
+          "descripcion": "HORNO ELECTRICO",
+          "codigo_articulo": "6836"
+        },
+        {
+          "numero": "55",
+          "descripcion": "HORNO ELECTRICO",
+          "codigo_articulo": "6836"
+        },
+        {
+          "numero": "56",
+          "descripcion": "HORNO ELECTRICO",
+          "codigo_articulo": "6836"
+        },
+        {
+          "numero": "57",
+          "descripcion": "HORNO MICROONDAS",
+          "codigo_articulo": "4480"
+        },
+        {
+          "numero": "58",
+          "descripcion": "HORNO MICROONDAS",
+          "codigo_articulo": "4480"
+        },
+        {
+          "numero": "59",
+          "descripcion": "JARRA ELECTRICA",
+          "codigo_articulo": "37488"
+        },
+        {
+          "numero": "60",
+          "descripcion": "LAVARROPA AUTOMATICA",
+          "codigo_articulo": "7410"
+        },
+        {
+          "numero": "61",
+          "descripcion": "LAVARROPA AUTOMATICA",
+          "codigo_articulo": "7410"
+        },
+        {
+          "numero": "62",
+          "descripcion": "LAVARROPA AUTOMATICA",
+          "codigo_articulo": "7410"
+        },
+        {
+          "numero": "63",
+          "descripcion": "PROCESADORA DE ALIMENTOS",
+          "codigo_articulo": "336"
+        },
+        {
+          "numero": "64",
+          "descripcion": "PROCESADORA DE ALIMENTOS",
+          "codigo_articulo": "336"
+        },
+        {
+          "numero": "65",
+          "descripcion": "PROCESADORA DE ALIMENTOS",
+          "codigo_articulo": "336"
+        },
+        {
+          "numero": "66",
+          "descripcion": "RADIADOR PARA CALEFACCION",
+          "codigo_articulo": "8618"
+        },
+        {
+          "numero": "67",
+          "descripcion": "SECAMANOS",
+          "codigo_articulo": "5295"
+        },
+        {
+          "numero": "68",
+          "descripcion": "SECAMANOS",
+          "codigo_articulo": "5295"
+        },
+        {
+          "numero": "69",
+          "descripcion": "SECAMANOS",
+          "codigo_articulo": "5295"
+        },
+        {
+          "numero": "70",
+          "descripcion": "SECAMANOS",
+          "codigo_articulo": "5295"
+        },
+        {
+          "numero": "71",
+          "descripcion": "SECARROPA AUTOMATICO DOMESTICO",
+          "codigo_articulo": "65813"
+        },
+        {
+          "numero": "72",
+          "descripcion": "SECARROPA AUTOMATICO DOMESTICO",
+          "codigo_articulo": "65813"
+        },
+        {
+          "numero": "73",
+          "descripcion": "SECARROPA AUTOMATICO DOMESTICO",
+          "codigo_articulo": "65813"
+        },
+        {
+          "numero": "74",
+          "descripcion": "SECARROPA AUTOMATICO DOMESTICO",
+          "codigo_articulo": "65813"
+        },
+        {
+          "numero": "75",
+          "descripcion": "TERMOCAFETERA",
+          "codigo_articulo": "74851"
+        },
+        {
+          "numero": "76",
+          "descripcion": "TERMOCAFETERA",
+          "codigo_articulo": "74851"
+        },
+        {
+          "numero": "77",
+          "descripcion": "TERMOCAFETERA",
+          "codigo_articulo": "74851"
+        },
+        {
+          "numero": "78",
+          "descripcion": "TERMOTANQUE",
+          "codigo_articulo": "4614"
+        },
+        {
+          "numero": "79",
+          "descripcion": "TERMOTANQUE",
+          "codigo_articulo": "4614"
+        },
+        {
+          "numero": "80",
+          "descripcion": "TERMOTANQUE",
+          "codigo_articulo": "4614"
+        },
+        {
+          "numero": "81",
+          "descripcion": "TERMOTANQUE",
+          "codigo_articulo": "4614"
+        },
+        {
+          "numero": "82",
+          "descripcion": "TERMOTANQUE",
+          "codigo_articulo": "4614"
+        },
+        {
+          "numero": "83",
+          "descripcion": "TERMOTANQUE",
+          "codigo_articulo": "4614"
+        },
+        {
+          "numero": "84",
+          "descripcion": "VENTILADOR",
+          "codigo_articulo": "441"
+        },
+        {
+          "numero": "85",
+          "descripcion": "VENTILADOR",
+          "codigo_articulo": "441"
+        },
+        {
+          "numero": "86",
+          "descripcion": "VENTILADOR",
+          "codigo_articulo": "441"
+        },
+        {
+          "numero": "87",
+          "descripcion": "VENTILADOR",
+          "codigo_articulo": "441"
+        },
+        {
+          "numero": "88",
+          "descripcion": "VENTILADOR",
+          "codigo_articulo": "441"
+        },
+        {
+          "numero": "89",
+          "descripcion": "VENTILADOR",
+          "codigo_articulo": "441"
         }
       ],
       "adjuntos": [
@@ -10990,7 +11210,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1373339_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 7/2026 UACM - ARCE | ANAFE A GAS | ANAFE A GAS | ANAFE A GAS | ASPIRADORA | ASPIRADORA | ASPIRADORA | ASPIRADORA | ASPIRADORA | ASPIRADORA | CAFETERA | CAFETERA | CAFETERA | CAFETERA | CAMPANA EXTRACTORA DE COCINA | CAMPANA EXTRACTORA DE COCINA | COCINA A SUPERGAS | COCINA COMBINADA | COCINA COMBINADA | COCINA COMBINADA | DESHUMIDIFICADOR DE AMBIENTE | DESHUMIDIFICADOR DE AMBIENTE | DESHUMIDIFICADOR DE AMBIENTE | ESTUFA ELECTRICA | ESTUFA ELECTRICA | ESTUFA ELECTRICA | ESTUFA ELECTRICA | ESTUFA ELECTRICA | EXTRACTOR DE AIRE | EXTRACTOR DE AIRE | EXTRACTOR DE AIRE | EXTRACTOR DE AIRE | FREEZER HORIZONTAL | FREEZER HORIZONTAL | FREEZER VERTICAL | FREEZER VERTICAL | FREEZER VERTICAL | FREEZER VERTICAL | HELADERA COMERCIAL | HELADERA COMERCIAL | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA FAMILIAR | HELADERA FAMILIAR",
+      "semantic_text": "Convenio Marco 7/2026 UACM - ARCE | ANAFE A GAS | ANAFE A GAS | ANAFE A GAS | ASPIRADORA | ASPIRADORA | ASPIRADORA | ASPIRADORA | ASPIRADORA | ASPIRADORA | CAFETERA | CAFETERA | CAFETERA | CAFETERA | CAMPANA EXTRACTORA DE COCINA | CAMPANA EXTRACTORA DE COCINA | COCINA A SUPERGAS | COCINA COMBINADA | COCINA COMBINADA | COCINA COMBINADA | DESHUMIDIFICADOR DE AMBIENTE | DESHUMIDIFICADOR DE AMBIENTE | DESHUMIDIFICADOR DE AMBIENTE | ESTUFA ELECTRICA | ESTUFA ELECTRICA | ESTUFA ELECTRICA | ESTUFA ELECTRICA | ESTUFA ELECTRICA | EXTRACTOR DE AIRE | EXTRACTOR DE AIRE | EXTRACTOR DE AIRE | EXTRACTOR DE AIRE | FREEZER HORIZONTAL | FREEZER HORIZONTAL | FREEZER VERTICAL | FREEZER VERTICAL | FREEZER VERTICAL | FREEZER VERTICAL | HELADERA COMERCIAL | HELADERA COMERCIAL | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA CON FREEZER DE DOS PUERTAS | HELADERA FAMILIAR | HELADERA FAMILIAR | HELADERA FAMILIAR | HELADERA FRIGOBAR | HELADERA FRIGOBAR | HELADERA VITRINA | HELADERA VITRINA | HELADERA VITRINA | HORNO ELECTRICO | HORNO ELECTRICO | HORNO ELECTRICO | HORNO ELECTRICO | HORNO ELECTRICO | HORNO MICROONDAS | HORNO MICROONDAS | JARRA ELECTRICA | LAVARROPA AUTOMATICA | LAVARROPA AUTOMATICA | LAVARROPA AUTOMATICA | PROCESADORA DE ALIMENTOS | PROCESADORA DE ALIMENTOS | PROCESADORA DE ALIMENTOS | RADIADOR PARA CALEFACCION | SECAMANOS | SECAMANOS | SECAMANOS | SECAMANOS | SECARROPA AUTOMATICO DOMESTICO | SECARROPA AUTOMATICO DOMESTICO | SECARROPA AUTOMATICO DOMESTICO | SECARROPA AUTOMATICO DOMESTICO | TERMOCAFETERA | TERMOCAFETERA | TERMOCAFETERA | TERMOTANQUE | TERMOTANQUE | TERMOTANQUE | TERMOTANQUE | TERMOTANQUE | TERMOTANQUE | VENTILADOR | VENTILADOR | VENTILADOR | VENTILADOR | VENTILADOR | VENTILADOR",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1373339"
     },
     {
@@ -18445,131 +18665,6 @@
           "numero": "75",
           "descripcion": "DULCE DE MEMBRILLO",
           "codigo_articulo": "180"
-        },
-        {
-          "numero": "76",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "77",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "78",
-          "descripcion": "DULCE DE ZAPALLO",
-          "codigo_articulo": "14027"
-        },
-        {
-          "numero": "79",
-          "descripcion": "DULCE DE ZAPALLO",
-          "codigo_articulo": "14027"
-        },
-        {
-          "numero": "80",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "81",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "82",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "83",
-          "descripcion": "EDULCORANTE (COMPRIMIDOS)",
-          "codigo_articulo": "16762"
-        },
-        {
-          "numero": "84",
-          "descripcion": "EDULCORANTE (POLVO)",
-          "codigo_articulo": "39889"
-        },
-        {
-          "numero": "85",
-          "descripcion": "EDULCORANTE (POLVO)",
-          "codigo_articulo": "39889"
-        },
-        {
-          "numero": "86",
-          "descripcion": "EDULCORANTE (SOLUCION)",
-          "codigo_articulo": "31357"
-        },
-        {
-          "numero": "87",
-          "descripcion": "EDULCORANTE (SOLUCION)",
-          "codigo_articulo": "31357"
-        },
-        {
-          "numero": "88",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "89",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "90",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "91",
-          "descripcion": "ESENCIA DE VAINILLA",
-          "codigo_articulo": "161"
-        },
-        {
-          "numero": "92",
-          "descripcion": "EXTRACTO DE TOMATE (USO ALIMENTICIO)",
-          "codigo_articulo": "14009"
-        },
-        {
-          "numero": "93",
-          "descripcion": "GALLETA DE ARROZ",
-          "codigo_articulo": "26649"
-        },
-        {
-          "numero": "94",
-          "descripcion": "GALLETA DE HARINA DE ARROZ",
-          "codigo_articulo": "69611"
-        },
-        {
-          "numero": "95",
-          "descripcion": "GALLETA MALTEADA",
-          "codigo_articulo": "26767"
-        },
-        {
-          "numero": "96",
-          "descripcion": "GALLETA MALTEADA",
-          "codigo_articulo": "26767"
-        },
-        {
-          "numero": "97",
-          "descripcion": "GALLETA MARINA",
-          "codigo_articulo": "39423"
-        },
-        {
-          "numero": "98",
-          "descripcion": "GARBANZO (USO HUMANO)",
-          "codigo_articulo": "3483"
-        },
-        {
-          "numero": "99",
-          "descripcion": "GARBANZO (USO HUMANO)",
-          "codigo_articulo": "3483"
-        },
-        {
-          "numero": "100",
-          "descripcion": "HARINA DE MAIZ (USO HUMANO)",
-          "codigo_articulo": "148"
         }
       ],
       "adjuntos": [
@@ -18630,7 +18725,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1383872_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 5/2026 UACM - ARCE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITUNA | ADOBO | ADOBO | AJI MOLIDO | AJI MOLIDO | AJO Y PEREJIL DESECADO | ALMIDON DE MAIZ | ALMIDON DE MAIZ | ANANA EN ALMIBAR | ANANA EN ALMIBAR | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ATUN ELABORADO | ATUN ELABORADO | AVENA LAMINADA (USO HUMANO) | AVENA LAMINADA (USO HUMANO) | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR IMPALPABLE | AZUCAR IMPALPABLE | CACAO EN POLVO | CACAO EN POLVO | CACAO EN POLVO | CAFE | CAFE | CAFE | CAFE | CAFE DE MALTA | CAFE DE MALTA | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAPSULAS PARA MAQUINA DE CAFE | CANELA | CHAMPIÑON | CHOCLO DESGRANADO (USO HUMANO) | COCO RALLADO | COCOA | CONDIMENTO VERDE | CONDIMENTO VERDE | DULCE DE BATATA | DULCE DE BATATA | DULCE DE BATATA | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE ZAPALLO | DULCE DE ZAPALLO | DURAZNOS EN ALMIBAR | DURAZNOS EN ALMIBAR | DURAZNOS EN ALMIBAR | EDULCORANTE (COMPRIMIDOS) | EDULCORANTE (POLVO) | EDULCORANTE (POLVO) | EDULCORANTE (SOLUCION) | EDULCORANTE (SOLUCION) | ENSALADA EN CONSERVA | ENSALADA EN CONSERVA | ENSALADA EN CONSERVA | ESENCIA DE VAINILLA | EXTRACTO DE TOMATE (USO ALIMENTICIO) | GALLETA DE ARROZ | GALLETA DE HARINA DE ARROZ | GALLETA MALTEADA | GALLETA MALTEADA | GALLETA MARINA | GARBANZO (USO HUMANO) | GARBANZO (USO HUMANO) | HARINA DE MAIZ (USO HUMANO)",
+      "semantic_text": "Convenio Marco 5/2026 UACM - ARCE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITUNA | ADOBO | ADOBO | AJI MOLIDO | AJI MOLIDO | AJO Y PEREJIL DESECADO | ALMIDON DE MAIZ | ALMIDON DE MAIZ | ANANA EN ALMIBAR | ANANA EN ALMIBAR | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ATUN ELABORADO | ATUN ELABORADO | AVENA LAMINADA (USO HUMANO) | AVENA LAMINADA (USO HUMANO) | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR IMPALPABLE | AZUCAR IMPALPABLE | CACAO EN POLVO | CACAO EN POLVO | CACAO EN POLVO | CAFE | CAFE | CAFE | CAFE | CAFE DE MALTA | CAFE DE MALTA | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAPSULAS PARA MAQUINA DE CAFE | CANELA | CHAMPIÑON | CHOCLO DESGRANADO (USO HUMANO) | COCO RALLADO | COCOA | CONDIMENTO VERDE | CONDIMENTO VERDE | DULCE DE BATATA | DULCE DE BATATA | DULCE DE BATATA | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1383872"
     },
     {
@@ -25316,6 +25411,46 @@
           "numero": "56",
           "descripcion": "PLATO HONDO",
           "codigo_articulo": "324"
+        },
+        {
+          "numero": "57",
+          "descripcion": "PLATO HONDO",
+          "codigo_articulo": "324"
+        },
+        {
+          "numero": "58",
+          "descripcion": "PLATO HONDO DESCARTABLE",
+          "codigo_articulo": "119375"
+        },
+        {
+          "numero": "59",
+          "descripcion": "PLATO HONDO DESCARTABLE",
+          "codigo_articulo": "119375"
+        },
+        {
+          "numero": "60",
+          "descripcion": "PLATO HONDO DESCARTABLE",
+          "codigo_articulo": "119375"
+        },
+        {
+          "numero": "61",
+          "descripcion": "PLATO LLANO",
+          "codigo_articulo": "325"
+        },
+        {
+          "numero": "62",
+          "descripcion": "PLATO LLANO",
+          "codigo_articulo": "325"
+        },
+        {
+          "numero": "63",
+          "descripcion": "PLATO LLANO",
+          "codigo_articulo": "325"
+        },
+        {
+          "numero": "64",
+          "descripcion": "PLATO LLANO",
+          "codigo_articulo": "325"
         }
       ],
       "adjuntos": [
@@ -25332,7 +25467,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1391338_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 9/2026 UACM - ARCE | BALANZA DE COCINA | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE PLASTICO RECTANGULAR | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | COLADOR FAMILIAR | COLADOR FAMILIAR | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUCHARA | CUCHILLA DE COCINA | CUCHILLO | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | JARRA DE PLASTICO | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | PLATO HONDO | PLATO HONDO | PLATO HONDO",
+      "semantic_text": "Convenio Marco 9/2026 UACM - ARCE | BALANZA DE COCINA | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE PLASTICO RECTANGULAR | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | COLADOR FAMILIAR | COLADOR FAMILIAR | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUCHARA | CUCHILLA DE COCINA | CUCHILLO | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | JARRA DE PLASTICO | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO LLANO | PLATO LLANO | PLATO LLANO | PLATO LLANO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1391338"
     },
     {
