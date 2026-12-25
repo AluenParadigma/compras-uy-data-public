@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:40:23.944260+00:00",
+  "generated_at": "2026-12-25T17:29:13.540523+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
-  "total_records": 486,
+  "total_records": 479,
   "data": [
     {
       "id": "i500874",
@@ -2094,6 +2094,87 @@
       ],
       "semantic_text": "Licitación Abreviada 10/2026 Banco Central del Uruguay | Banco Central del Uruguay | ARRENDAMIENTO DE FOTOCOPIADORA",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1390839"
+    },
+    {
+      "id": "i509848",
+      "titulo": "Compra Directa D202793A/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "objeto": "",
+      "fecha_publicacion": "24/12/2026 15:30",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "06/01/2027 23:59",
+      "acto_apertura": "",
+      "items": [],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509848.html"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i509848_2.PDF"
+        }
+      ],
+      "semantic_text": "Compra Directa D202793A/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509848"
+    },
+    {
+      "id": "1397988",
+      "titulo": "Concurso de Precios 7971/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "24/12/2026 15:05",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "12/01/2027 11:00",
+      "acto_apertura": "12/01/2027 11:00",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "MEDIDOR DE PH",
+          "codigo_articulo": "4059"
+        },
+        {
+          "numero": "2",
+          "descripcion": "MEDIDOR DE PH",
+          "codigo_articulo": "4059"
+        },
+        {
+          "numero": "3",
+          "descripcion": "TURBIDIMETRO",
+          "codigo_articulo": "5438"
+        },
+        {
+          "numero": "4",
+          "descripcion": "TURBIDIMETRO",
+          "codigo_articulo": "5438"
+        },
+        {
+          "numero": "5",
+          "descripcion": "COLORIMETRO PORTATIL",
+          "codigo_articulo": "6998"
+        },
+        {
+          "numero": "6",
+          "descripcion": "DETECTOR DE GASES",
+          "codigo_articulo": "7100"
+        },
+        {
+          "numero": "7",
+          "descripcion": "COLORIMETRO",
+          "codigo_articulo": "15541"
+        },
+        {
+          "numero": "8",
+          "descripcion": "MONITOR DE CLORO",
+          "codigo_articulo": "103157"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1397988.pdf"
+        }
+      ],
+      "semantic_text": "Concurso de Precios 7971/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | MEDIDOR DE PH | MEDIDOR DE PH | TURBIDIMETRO | TURBIDIMETRO | COLORIMETRO PORTATIL | DETECTOR DE GASES | COLORIMETRO | MONITOR DE CLORO",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397988"
     },
     {
       "id": "1397981",
@@ -9534,120 +9615,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1385665"
     },
     {
-      "id": "1397409",
-      "titulo": "Compra por Excepción 1062/2026 Ministerio de Salud Pública | Dirección General de la Salud",
-      "objeto": "",
-      "fecha_publicacion": "22/12/2026 17:35",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 18:00",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "SISTEMA SUTURA PERCUTANEA PARA CIERRE DE PUNCION DE ARTERIA FEMORAL",
-          "codigo_articulo": "74417"
-        },
-        {
-          "numero": "2",
-          "descripcion": "INTRODUCTOR FEMORAL",
-          "codigo_articulo": "72468"
-        },
-        {
-          "numero": "3",
-          "descripcion": "INTRODUCTOR FEMORAL",
-          "codigo_articulo": "72468"
-        },
-        {
-          "numero": "4",
-          "descripcion": "INTRODUCTOR",
-          "codigo_articulo": "19154"
-        },
-        {
-          "numero": "5",
-          "descripcion": "CATETER TIPO MULLINS",
-          "codigo_articulo": "18127"
-        },
-        {
-          "numero": "6",
-          "descripcion": "CATETER PIG TAIL",
-          "codigo_articulo": "18075"
-        },
-        {
-          "numero": "7",
-          "descripcion": "GUIA HIDROFILICA PARA ANGIOPLASTIA",
-          "codigo_articulo": "19035"
-        },
-        {
-          "numero": "8",
-          "descripcion": "GUIA HIDROFILICA PARA ANGIOPLASTIA",
-          "codigo_articulo": "19035"
-        },
-        {
-          "numero": "9",
-          "descripcion": "ALAMBRE GUIA RIGIDO",
-          "codigo_articulo": "68586"
-        },
-        {
-          "numero": "10",
-          "descripcion": "BALON PARA VALVULOPLASTIA MITRAL PERCUTANEA",
-          "codigo_articulo": "37513"
-        },
-        {
-          "numero": "11",
-          "descripcion": "IMPLANTE VALVULAR AORTICO PERCUTANEO",
-          "codigo_articulo": "79570"
-        },
-        {
-          "numero": "12",
-          "descripcion": "VALVULA BIOLOGICA ( CARDIACA)",
-          "codigo_articulo": "71833"
-        },
-        {
-          "numero": "13",
-          "descripcion": "HONORARIO CONSULTA MEDICA- CIRUJANO",
-          "codigo_articulo": "65467"
-        },
-        {
-          "numero": "14",
-          "descripcion": "HONORARIO DE ANESTESISTA",
-          "codigo_articulo": "64897"
-        },
-        {
-          "numero": "15",
-          "descripcion": "HONORARIO CONSULTA MEDICA - ECOGRAFIA",
-          "codigo_articulo": "75357"
-        },
-        {
-          "numero": "16",
-          "descripcion": "ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-          "codigo_articulo": "74304"
-        },
-        {
-          "numero": "17",
-          "descripcion": "SERVICIO DE INTERNACION EN CAMA DE CTI PARA ADULTOS",
-          "codigo_articulo": "14568"
-        },
-        {
-          "numero": "18",
-          "descripcion": "SERVICIO DE INTERNACION EN CAMA DE CUIDADOS INTERMEDIOS DE ADULTOS",
-          "codigo_articulo": "72982"
-        },
-        {
-          "numero": "19",
-          "descripcion": "SERVICIO DE INTERNACION EN CAMA DE CUIDADOS MODERADOS DE ADULTOS",
-          "codigo_articulo": "101158"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pedido_1397409.pdf"
-        }
-      ],
-      "semantic_text": "Compra por Excepción 1062/2026 Ministerio de Salud Pública | Dirección General de la Salud | SISTEMA SUTURA PERCUTANEA PARA CIERRE DE PUNCION DE ARTERIA FEMORAL | INTRODUCTOR FEMORAL | INTRODUCTOR FEMORAL | INTRODUCTOR | CATETER TIPO MULLINS | CATETER PIG TAIL | GUIA HIDROFILICA PARA ANGIOPLASTIA | GUIA HIDROFILICA PARA ANGIOPLASTIA | ALAMBRE GUIA RIGIDO | BALON PARA VALVULOPLASTIA MITRAL PERCUTANEA | IMPLANTE VALVULAR AORTICO PERCUTANEO | VALVULA BIOLOGICA ( CARDIACA) | HONORARIO CONSULTA MEDICA- CIRUJANO | HONORARIO DE ANESTESISTA | HONORARIO CONSULTA MEDICA - ECOGRAFIA | ARRENDAMIENTO DE SALA DE HEMODINAMIA | SERVICIO DE INTERNACION EN CAMA DE CTI PARA ADULTOS | SERVICIO DE INTERNACION EN CAMA DE CUIDADOS INTERMEDIOS DE ADULTOS | SERVICIO DE INTERNACION EN CAMA DE CUIDADOS MODERADOS DE ADULTOS",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397409"
-    },
-    {
       "id": "i509608",
       "titulo": "Compra Directa D202909/2026 Intendencia de Montevideo | Intendencia de Montevideo",
       "objeto": "",
@@ -10350,75 +10317,6 @@
       ],
       "semantic_text": "Licitación Abreviada A198724/2026 Intendencia de Montevideo | Intendencia de Montevideo",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508230"
-    },
-    {
-      "id": "1397333",
-      "titulo": "Compra por Excepción 1058/2026 Ministerio de Salud Pública | Dirección General de la Salud",
-      "objeto": "",
-      "fecha_publicacion": "22/12/2026 14:45",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 19:00",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "STENT PERIFERICO CUBIERTO AUTOEXPANDIBLE",
-          "codigo_articulo": "20860"
-        },
-        {
-          "numero": "2",
-          "descripcion": "BALON PARA ANGIOPLASTIA CORONARIA",
-          "codigo_articulo": "37496"
-        },
-        {
-          "numero": "3",
-          "descripcion": "CATETER ANGIOGRAFICO CARDIACO",
-          "codigo_articulo": "37552"
-        },
-        {
-          "numero": "4",
-          "descripcion": "GUIA HIDROFILICA PARA ANGIOPLASTIA",
-          "codigo_articulo": "19035"
-        },
-        {
-          "numero": "5",
-          "descripcion": "VAINA DE PUNCION TRANSPETAL",
-          "codigo_articulo": "79209"
-        },
-        {
-          "numero": "6",
-          "descripcion": "INTRODUCTOR",
-          "codigo_articulo": "19154"
-        },
-        {
-          "numero": "7",
-          "descripcion": "LAZO VASCULAR",
-          "codigo_articulo": "67431"
-        },
-        {
-          "numero": "8",
-          "descripcion": "ENDOPROTESIS DE RAMA ILIACA EXTENSION",
-          "codigo_articulo": "37625"
-        },
-        {
-          "numero": "9",
-          "descripcion": "BALON ELASTOMERICO PARA DILATACION DE ENDOPROTESIS AORTICA",
-          "codigo_articulo": "17449"
-        },
-        {
-          "numero": "10",
-          "descripcion": "ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-          "codigo_articulo": "74304"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pedido_1397333.pdf"
-        }
-      ],
-      "semantic_text": "Compra por Excepción 1058/2026 Ministerio de Salud Pública | Dirección General de la Salud | STENT PERIFERICO CUBIERTO AUTOEXPANDIBLE | BALON PARA ANGIOPLASTIA CORONARIA | CATETER ANGIOGRAFICO CARDIACO | GUIA HIDROFILICA PARA ANGIOPLASTIA | VAINA DE PUNCION TRANSPETAL | INTRODUCTOR | LAZO VASCULAR | ENDOPROTESIS DE RAMA ILIACA EXTENSION | BALON ELASTOMERICO PARA DILATACION DE ENDOPROTESIS AORTICA | ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397333"
     },
     {
       "id": "1395473",
@@ -11499,32 +11397,6 @@
       ],
       "semantic_text": "Compra Directa 21640/2026 Administración de Servicios de Salud del Estado | Centro Auxiliar de Pando | LAMOTRIGINA (COMPRIMIDOS) | METADONA (COMPRIMIDOS) | PERMETRINA (EMULSION) | CARBON ACTIVADO (POLVO) | HIDROGEL (USO DERMICO) | APOSITO HIDROGEL (APOSITO BIOACTIVO) | APOSITO ESTERIL DE ALGINATO DE CALCIO | METRONIDAZOL (USO TOPICO) | CLINDAMICINA (SUSPENSION) | DAPAGLIFLOZINA | PROTECTOR DE PIEL Y/O MUCOSA | PROTECTOR SOLAR | PROPOFOL | MIDAZOLAM (INYECTABLE) | FLUCONAZOL (COMPRIMIDOS) | CEFUROXIME-AXETIL (SUSPENSION) | TRETINOINA (TOPICO CUTANEO) | METFORMINA (COMPRIMIDOS) | IVERMECTINA (SOLUCION) | HIDROCORTISONA (TOPICO CUTANEO) | DESONIDA (CREMA) | CLOBETASOL (POMADA) | IMIQUIMOD (USO DERMICO) | ACICLOVIR (POMADA) | KETOCONAZOL (CHAMPU) | CIPROFIBRATO (COMPRIMIDOS) | JABON CON CLORHEXIDINA | VASELINA LIQUIDA | ENALAPRIL (COMPRIMIDO) | ENALAPRIL (COMPRIMIDO) | BIFONAZOL ( USO TOPICO) | SULFADIAZINA ARGENTICA | PEROXIDO DE BENZOILO (USO DERMICO) | MUPIROCINA (TOPICO CUTANEO) | BACITRACINA (USO DERMICO) | PROPRANOLOL | AMIODARONA (COMPRIMIDOS) | OSELTAMIVIR (SUSPENSION) | OSELTAMIVIR (COMPRIMIDOS) | ACIDO ACETIL SALICILICO (COMPRIMIDOS) | ACIDO ACETIL SALICILICO (COMPRIMIDOS) | APIXABAN ( COMPRIMIDOS) | APIXABAN ( COMPRIMIDOS) | BETAMETASONA (POMADA) | ANTIBIOTICOS CON CORTICOIDES (USO OTICO) | CORTICOIDES CON ANTIBACTERIANO Y ANTIMICOTICO | SULFADIAZINA ARGENTICA ASOCIADA | SULFADIAZINA ARGENTICA ASOCIADA | ASOCIACION DE HIPOTENSORES OCULARES | ANTIBIOTICO ASOCIADO C/VASOCONSTRICTOR (USO OFTALMICO) | ANTIBIOTICOS Y CORTICOIDES ASOCIADOS (USO OFTALMICO) | ANTIBIOTICOS Y CORTICOIDES ASOCIADOS (USO OFTALMICO) | SALES DE HIERRO (COMPRIMIDOS) | FOSFATO DE SODIO (ENEMA) | ANTIHEMORROIDALES CON CORTICOIDES | ALCOHOL ETILICO EUCALIPTADO (ETANOL) | BUTILHIOSCINA CON ANALGESICOS | BUTILHIOSCINA CON ANALGESICOS | ACIDO CITRICO Y CITRATO DE POTASIO ORAL BEBIBLE | MESALAZINA | RIFAXIMINA (COMPRIMIDOS) | FTALILSULFATIAZOL (COMPRIMIDOS) | BISACODILO (SUPOSITORIOS) | BISACODILO (COMPRIMIDOS) | LACTULOSA (SOLUCION ORAL) | PINAVERIO (COMPRIMIDOS) | MEBEVERINA (COMPRIMIDOS) | BUTILHIOSCINA | METOCLOPRAMIDA (GOTAS) | METOCLOPRAMIDA (INYECTABLE) | METOCLOPRAMIDA | DOMPERIDONA (COMPRIMIDO) | SIMETICONA (COMPRIMIDO) | OMEPRAZOL (COMPRIMIDO) | RANITIDINA (INYECTABLE) | FAMOTIDINA (COMPRIMIDOS) | TESTOSTERONA (INYECTABLE) | METFORMINA (COMPRIMIDOS) | TIAPRIDE (INYECTABLE) | TIAPRIDE (COMPRIMIDOS)",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397263"
-    },
-    {
-      "id": "i509418",
-      "titulo": "Compra Directa D203504/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 16:00",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509418.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 3",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i509418_3.PDF"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i509418_2.html"
-        }
-      ],
-      "semantic_text": "Compra Directa D203504/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509418"
     },
     {
       "id": "1397279",
@@ -13829,24 +13701,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1370920"
     },
     {
-      "id": "i509428",
-      "titulo": "Compra Directa 2540/2026 Intendencia de Canelones | Intendencia de Canelones",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 16:37",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 17:00",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509428.rar"
-        }
-      ],
-      "semantic_text": "Compra Directa 2540/2026 Intendencia de Canelones | Intendencia de Canelones",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509428"
-    },
-    {
       "id": "1391950",
       "titulo": "Licitación Pública 104054/2026 Administración Nacional de Usinas y Trasmisiones Eléctricas | Administración Nacional de Usinas y Trasmisiones Eléctricas",
       "objeto": "",
@@ -14411,46 +14265,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397038"
     },
     {
-      "id": "i509419",
-      "titulo": "Compra Directa D202860/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 18:00",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509419.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i509419_2.ODT"
-        }
-      ],
-      "semantic_text": "Compra Directa D202860/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509419"
-    },
-    {
-      "id": "i509416",
-      "titulo": "Compra Directa D201856X/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509416.html"
-        }
-      ],
-      "semantic_text": "Compra Directa D201856X/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509416"
-    },
-    {
       "id": "i509415",
       "titulo": "Compra Directa D200612/2026 Intendencia de Montevideo | Intendencia de Montevideo",
       "objeto": "",
@@ -14807,28 +14621,6 @@
       ],
       "semantic_text": "Licitación Abreviada 33/2026 Intendencia de Río Negro | Intendencia de Río Negro | EJECUCION DE OBRA DE INFRAESTRUCTURA",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1396958"
-    },
-    {
-      "id": "i509364",
-      "titulo": "Compra Directa D202925/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 13:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509364.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i509364_2.PDF"
-        }
-      ],
-      "semantic_text": "Compra Directa D202925/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509364"
     },
     {
       "id": "i509365",
@@ -16016,28 +15808,6 @@
       ],
       "semantic_text": "Licitación Abreviada A198389A/2026 Intendencia de Montevideo | Intendencia de Montevideo",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509247"
-    },
-    {
-      "id": "i509246",
-      "titulo": "Compra Directa D198277A/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "18/12/2026 19:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509246.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i509246_2.html"
-        }
-      ],
-      "semantic_text": "Compra Directa D198277A/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509246"
     },
     {
       "id": "1396684",
@@ -20868,286 +20638,6 @@
           "numero": "44",
           "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
           "codigo_articulo": "37246"
-        },
-        {
-          "numero": "45",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "46",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "47",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "48",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "49",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "50",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "51",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "52",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "53",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "54",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "55",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "56",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "57",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "58",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "59",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "60",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "61",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "62",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "63",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "64",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "65",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "66",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "67",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "68",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "69",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "70",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "71",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "72",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "73",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "74",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "75",
-          "descripcion": "INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA",
-          "codigo_articulo": "37237"
-        },
-        {
-          "numero": "76",
-          "descripcion": "INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA",
-          "codigo_articulo": "37237"
-        },
-        {
-          "numero": "77",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "78",
-          "descripcion": "INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA",
-          "codigo_articulo": "37237"
-        },
-        {
-          "numero": "79",
-          "descripcion": "REACTIVO DE ALDOLASA",
-          "codigo_articulo": "33951"
-        },
-        {
-          "numero": "80",
-          "descripcion": "INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA",
-          "codigo_articulo": "37237"
-        },
-        {
-          "numero": "81",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "82",
-          "descripcion": "INSUMOS PARA EQUIPO DE CONTROL METABOLICO DE DIABETES",
-          "codigo_articulo": "37240"
-        },
-        {
-          "numero": "83",
-          "descripcion": "INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO",
-          "codigo_articulo": "37248"
-        },
-        {
-          "numero": "84",
-          "descripcion": "INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO",
-          "codigo_articulo": "37248"
-        },
-        {
-          "numero": "85",
-          "descripcion": "INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO",
-          "codigo_articulo": "37248"
-        },
-        {
-          "numero": "86",
-          "descripcion": "INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO",
-          "codigo_articulo": "37248"
-        },
-        {
-          "numero": "87",
-          "descripcion": "REACTIVO PARA DETECCION DE FACTOR REUMATOIDEO (RA TEST)",
-          "codigo_articulo": "22164"
-        },
-        {
-          "numero": "88",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "89",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "90",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "91",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "92",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "93",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "94",
-          "descripcion": "INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
-          "codigo_articulo": "37246"
-        },
-        {
-          "numero": "95",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "96",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "97",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "98",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "99",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
-        },
-        {
-          "numero": "100",
-          "descripcion": "INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
-          "codigo_articulo": "63069"
         }
       ],
       "adjuntos": [
@@ -21252,7 +20742,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1367499_0.ods"
         }
       ],
-      "semantic_text": "Licitación Pública 10032/2026 UCC - ASSE | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | REACTIVO DE ALDOLASA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO DE CONTROL METABOLICO DE DIABETES | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | REACTIVO PARA DETECCION DE FACTOR REUMATOIDEO (RA TEST) | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | REACTIVO DE ALDOLASA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO DE CONTROL METABOLICO DE DIABETES | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | REACTIVO PARA DETECCION DE FACTOR REUMATOIDEO (RA TEST) | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA",
+      "semantic_text": "Licitación Pública 10032/2026 UCC - ASSE | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | REACTIVO DE ALDOLASA | INSUMOS PARA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO DE BIOQUIMICA CLINICA | INSUMOS PARA BIOQUIMICA CLINICA EQUIPO ANALIZADOR AUTOMATIZADO MULTIPARAMETRICO, CON CONSUMIBLES, SECCION BIOQUIMICA | INSUMOS PARA EQUIPO DE CONTROL METABOLICO DE DIABETES | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | INSUMOS PARA IONOGRAMAS EN EQUIPOS ANALIZADORES DE ELECTRODOS ION SELECTIVO | REACTIVO PARA DETECCION DE FACTOR REUMATOIDEO (RA TEST) | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO | INSUMOS PARA EQUIPO PARA INMUNOANALISIS DE DROGAS TERAPEUTICAS Y DE ABUSO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1367499"
     },
     {
@@ -21397,28 +20887,6 @@
       ],
       "semantic_text": "Licitación Abreviada 192/2026 Administración de Servicios de Salud del Estado | Administración de Servicios de Salud del Estado | CANTONERA DE METAL Y PAPEL | PLACA DE MDF | MASILLA PARA JUNTAS DE YESO | MASILLA PARA JUNTAS DE YESO | PLACA DE YESO | SOLERA PARA PLACA DE YESO | MONTANTE PARA PLACA DE YESO | PERFIL OMEGA DE CHAPA GALVANIZADA | CUBRE CANTO MELAMINICO PREENCOLADO | ZOCALO DE MADERA",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1395860"
-    },
-    {
-      "id": "i508996",
-      "titulo": "Compra Directa D202683/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "16/12/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "24/12/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i508996.html"
-        },
-        {
-          "texto": "Archivo adjunto de la aclaración Nº 2",
-          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i508996_2.PDF"
-        }
-      ],
-      "semantic_text": "Compra Directa D202683/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508996"
     },
     {
       "id": "1395897",
@@ -21871,131 +21339,6 @@
           "numero": "75",
           "descripcion": "DULCE DE MEMBRILLO",
           "codigo_articulo": "180"
-        },
-        {
-          "numero": "76",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "77",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "78",
-          "descripcion": "DULCE DE ZAPALLO",
-          "codigo_articulo": "14027"
-        },
-        {
-          "numero": "79",
-          "descripcion": "DULCE DE ZAPALLO",
-          "codigo_articulo": "14027"
-        },
-        {
-          "numero": "80",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "81",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "82",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "83",
-          "descripcion": "EDULCORANTE (COMPRIMIDOS)",
-          "codigo_articulo": "16762"
-        },
-        {
-          "numero": "84",
-          "descripcion": "EDULCORANTE (POLVO)",
-          "codigo_articulo": "39889"
-        },
-        {
-          "numero": "85",
-          "descripcion": "EDULCORANTE (POLVO)",
-          "codigo_articulo": "39889"
-        },
-        {
-          "numero": "86",
-          "descripcion": "EDULCORANTE (SOLUCION)",
-          "codigo_articulo": "31357"
-        },
-        {
-          "numero": "87",
-          "descripcion": "EDULCORANTE (SOLUCION)",
-          "codigo_articulo": "31357"
-        },
-        {
-          "numero": "88",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "89",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "90",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "91",
-          "descripcion": "ESENCIA DE VAINILLA",
-          "codigo_articulo": "161"
-        },
-        {
-          "numero": "92",
-          "descripcion": "EXTRACTO DE TOMATE (USO ALIMENTICIO)",
-          "codigo_articulo": "14009"
-        },
-        {
-          "numero": "93",
-          "descripcion": "GALLETA DE ARROZ",
-          "codigo_articulo": "26649"
-        },
-        {
-          "numero": "94",
-          "descripcion": "GALLETA DE HARINA DE ARROZ",
-          "codigo_articulo": "69611"
-        },
-        {
-          "numero": "95",
-          "descripcion": "GALLETA MALTEADA",
-          "codigo_articulo": "26767"
-        },
-        {
-          "numero": "96",
-          "descripcion": "GALLETA MALTEADA",
-          "codigo_articulo": "26767"
-        },
-        {
-          "numero": "97",
-          "descripcion": "GALLETA MARINA",
-          "codigo_articulo": "39423"
-        },
-        {
-          "numero": "98",
-          "descripcion": "GARBANZO (USO HUMANO)",
-          "codigo_articulo": "3483"
-        },
-        {
-          "numero": "99",
-          "descripcion": "GARBANZO (USO HUMANO)",
-          "codigo_articulo": "3483"
-        },
-        {
-          "numero": "100",
-          "descripcion": "HARINA DE MAIZ (USO HUMANO)",
-          "codigo_articulo": "148"
         }
       ],
       "adjuntos": [
@@ -22056,7 +21399,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1383872_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 5/2026 UACM - ARCE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITUNA | ADOBO | ADOBO | AJI MOLIDO | AJI MOLIDO | AJO Y PEREJIL DESECADO | ALMIDON DE MAIZ | ALMIDON DE MAIZ | ANANA EN ALMIBAR | ANANA EN ALMIBAR | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ATUN ELABORADO | ATUN ELABORADO | AVENA LAMINADA (USO HUMANO) | AVENA LAMINADA (USO HUMANO) | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR IMPALPABLE | AZUCAR IMPALPABLE | CACAO EN POLVO | CACAO EN POLVO | CACAO EN POLVO | CAFE | CAFE | CAFE | CAFE | CAFE DE MALTA | CAFE DE MALTA | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAPSULAS PARA MAQUINA DE CAFE | CANELA | CHAMPIÑON | CHOCLO DESGRANADO (USO HUMANO) | COCO RALLADO | COCOA | CONDIMENTO VERDE | CONDIMENTO VERDE | DULCE DE BATATA | DULCE DE BATATA | DULCE DE BATATA | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE ZAPALLO | DULCE DE ZAPALLO | DURAZNOS EN ALMIBAR | DURAZNOS EN ALMIBAR | DURAZNOS EN ALMIBAR | EDULCORANTE (COMPRIMIDOS) | EDULCORANTE (POLVO) | EDULCORANTE (POLVO) | EDULCORANTE (SOLUCION) | EDULCORANTE (SOLUCION) | ENSALADA EN CONSERVA | ENSALADA EN CONSERVA | ENSALADA EN CONSERVA | ESENCIA DE VAINILLA | EXTRACTO DE TOMATE (USO ALIMENTICIO) | GALLETA DE ARROZ | GALLETA DE HARINA DE ARROZ | GALLETA MALTEADA | GALLETA MALTEADA | GALLETA MARINA | GARBANZO (USO HUMANO) | GARBANZO (USO HUMANO) | HARINA DE MAIZ (USO HUMANO)",
+      "semantic_text": "Convenio Marco 5/2026 UACM - ARCE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITUNA | ADOBO | ADOBO | AJI MOLIDO | AJI MOLIDO | AJO Y PEREJIL DESECADO | ALMIDON DE MAIZ | ALMIDON DE MAIZ | ANANA EN ALMIBAR | ANANA EN ALMIBAR | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ATUN ELABORADO | ATUN ELABORADO | AVENA LAMINADA (USO HUMANO) | AVENA LAMINADA (USO HUMANO) | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR IMPALPABLE | AZUCAR IMPALPABLE | CACAO EN POLVO | CACAO EN POLVO | CACAO EN POLVO | CAFE | CAFE | CAFE | CAFE | CAFE DE MALTA | CAFE DE MALTA | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAPSULAS PARA MAQUINA DE CAFE | CANELA | CHAMPIÑON | CHOCLO DESGRANADO (USO HUMANO) | COCO RALLADO | COCOA | CONDIMENTO VERDE | CONDIMENTO VERDE | DULCE DE BATATA | DULCE DE BATATA | DULCE DE BATATA | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1383872"
     },
     {
@@ -24256,186 +23599,6 @@
           "numero": "64",
           "descripcion": "PLATO LLANO",
           "codigo_articulo": "325"
-        },
-        {
-          "numero": "65",
-          "descripcion": "PLATO LLANO DESCARTABLE",
-          "codigo_articulo": "119374"
-        },
-        {
-          "numero": "66",
-          "descripcion": "PLATO LLANO DESCARTABLE",
-          "codigo_articulo": "119374"
-        },
-        {
-          "numero": "67",
-          "descripcion": "PLATO LLANO DESCARTABLE",
-          "codigo_articulo": "119374"
-        },
-        {
-          "numero": "68",
-          "descripcion": "RECIPIENTE DE PLASTICO CON TAPA",
-          "codigo_articulo": "906"
-        },
-        {
-          "numero": "69",
-          "descripcion": "RECIPIENTE DE PLASTICO CON TAPA",
-          "codigo_articulo": "906"
-        },
-        {
-          "numero": "70",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "71",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "72",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "73",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "74",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "75",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "76",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "77",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "78",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "79",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "80",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "81",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "82",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "83",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "84",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "85",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "86",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "87",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "88",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "89",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "90",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "91",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "92",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "93",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "94",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "95",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "96",
-          "descripcion": "TABLA DE COCINA",
-          "codigo_articulo": "27392"
-        },
-        {
-          "numero": "97",
-          "descripcion": "TABLA DE COCINA",
-          "codigo_articulo": "27392"
-        },
-        {
-          "numero": "98",
-          "descripcion": "TAZA PARA CAFE",
-          "codigo_articulo": "14317"
-        },
-        {
-          "numero": "99",
-          "descripcion": "TAZA PARA CAFE",
-          "codigo_articulo": "14317"
-        },
-        {
-          "numero": "100",
-          "descripcion": "TAZA PARA CAFE",
-          "codigo_articulo": "14317"
         }
       ],
       "adjuntos": [
@@ -24452,7 +23615,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1391338_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 9/2026 UACM - ARCE | BALANZA DE COCINA | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE PLASTICO RECTANGULAR | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | COLADOR FAMILIAR | COLADOR FAMILIAR | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUCHARA | CUCHILLA DE COCINA | CUCHILLO | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | JARRA DE PLASTICO | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO LLANO | PLATO LLANO | PLATO LLANO | PLATO LLANO | PLATO LLANO DESCARTABLE | PLATO LLANO DESCARTABLE | PLATO LLANO DESCARTABLE | RECIPIENTE DE PLASTICO CON TAPA | RECIPIENTE DE PLASTICO CON TAPA | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE ISOTERMICO PARA LIQUIDOS | RECIPIENTE ISOTERMICO PARA LIQUIDOS | RECIPIENTE ISOTERMICO PARA LIQUIDOS | RECIPIENTE ISOTERMICO PARA LIQUIDOS | SARTEN | SARTEN | SARTEN | SARTEN | TABLA DE COCINA | TABLA DE COCINA | TAZA PARA CAFE | TAZA PARA CAFE | TAZA PARA CAFE",
+      "semantic_text": "Convenio Marco 9/2026 UACM - ARCE | BALANZA DE COCINA | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE PLASTICO RECTANGULAR | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | COLADOR FAMILIAR | COLADOR FAMILIAR | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUCHARA | CUCHILLA DE COCINA | CUCHILLO | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | JARRA DE PLASTICO | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO LLANO | PLATO LLANO | PLATO LLANO | PLATO LLANO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1391338"
     },
     {
