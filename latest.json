@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T17:29:13.540523+00:00",
+  "generated_at": "2026-12-26T16:46:16.742901+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
-  "total_records": 479,
+  "total_records": 478,
   "data": [
     {
       "id": "i500874",
@@ -13516,24 +13516,6 @@
       ],
       "semantic_text": "Procedimiento Especial 21/2026 Ministerio del Interior | Dirección Nacional de Sanidad Policial | CITRATO DE POTASIO ( COMPRIMIDO) | DENOSUMAB (INYECTABLE) | DILTIAZEM (COMPRIMIDOS) | DIVALPROATOS (COMPRIMIDOS) | ENZIMA PANCREATICA (MG) | ESOMEPRAZOL (GRANULADO ORAL) | ESOMEPRAZOL (COMPRIMIDOS) | EXEMESTANO (COMPRIMIDOS) | EXTRACTO DE CANNABIS SATIVA (SOLUCION ORAL) | FAMPRIDINA ( COMPRIMIDO) | LAGRIMA ARTIFICIAL (USO OFTALMICO) | HIERRO CARBOXIMALTOSA (INYECTABLE) | LATANOPROST (USO OFTALMICO GOTAS) | LEUPROLIDE (INYECTABLE) | PRAMIPEXOL (COMPRIMIDOS) | RITUXIMAB (INYECTABLE) | RITUXIMAB (INYECTABLE) | SIMETICONA (COMPRIMIDO) | TEMOZOLOMIDA (COMPRIMIDOS) | TETRABENAZINA (COMPRIMIDO) | TOXINA BOTULINICA (INYECTABLE) | RIVAROXABAN (COMPRIMIDOS) | RIVAROXABAN (COMPRIMIDOS) | LATANOPROST (USO OFTALMICO GOTAS)",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397036"
-    },
-    {
-      "id": "i509450",
-      "titulo": "Compra Directa D202075/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 17:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "25/12/2026 19:00",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509450.html"
-        }
-      ],
-      "semantic_text": "Compra Directa D202075/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509450"
     },
     {
       "id": "i509447",
