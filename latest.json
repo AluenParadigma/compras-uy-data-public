@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T16:46:16.742901+00:00",
+  "generated_at": "2026-12-27T17:15:40.107547+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
-  "total_records": 478,
+  "total_records": 476,
   "data": [
     {
       "id": "i500874",
@@ -14245,42 +14245,6 @@
       ],
       "semantic_text": "Concurso de Precios 146804/2026 Administración Nacional de Combustible, Alcohol y Portland | Administración Nacional de Combustible, Alcohol y Portland | FLETES EN CAMION",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1397038"
-    },
-    {
-      "id": "i509415",
-      "titulo": "Compra Directa D200612/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "26/12/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509415.html"
-        }
-      ],
-      "semantic_text": "Compra Directa D200612/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509415"
-    },
-    {
-      "id": "i509414",
-      "titulo": "Compra Directa D200594/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "objeto": "",
-      "fecha_publicacion": "21/12/2026 15:30",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "26/12/2026 23:59",
-      "acto_apertura": "",
-      "items": [],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i509414.html"
-        }
-      ],
-      "semantic_text": "Compra Directa D200594/2026 Intendencia de Montevideo | Intendencia de Montevideo",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509414"
     },
     {
       "id": "1384671",
