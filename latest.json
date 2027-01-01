@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:18:20.718368+00:00",
+  "generated_at": "2027-01-01T18:36:54.262792+00:00",
   "source": "Compras Estatales Uruguay / ARCE",
   "source_url": "https://www.comprasestatales.gub.uy/consultas/",
   "publication_type": "Llamados vigentes",
@@ -8238,30 +8238,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1373339"
     },
     {
-      "id": "1396328",
-      "titulo": "Licitación Abreviada 27893/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
-      "objeto": "",
-      "fecha_publicacion": "17/12/2026 23:35",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "05/01/2027 11:00",
-      "acto_apertura": "05/01/2027 11:00",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "CONTRATACION DE PERSONAL ADMINISTRATIVO",
-          "codigo_articulo": "76071"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1396328.doc"
-        }
-      ],
-      "semantic_text": "Licitación Abreviada 27893/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CONTRATACION DE PERSONAL ADMINISTRATIVO",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1396328"
-    },
-    {
       "id": "1396326",
       "titulo": "Compra Directa 90314/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
       "objeto": "de la compra: Reparaciones de Revestimientos de Fachadas de la Oficina Central Comercial-Técnica-Administrativa T. y Tres ubicada en calle M.Oribe N°1489.- Recepción de ofertas hasta: 15/01/2027 11:00hs",
@@ -11672,6 +11648,209 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1392752"
     },
     {
+      "id": "i510338",
+      "titulo": "Licitación Abreviada A203422/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "objeto": "",
+      "fecha_publicacion": "31/12/2026 15:30",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "21/01/2027 11:45",
+      "acto_apertura": "21/01/2027 11:45",
+      "items": [],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i510338.html"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 3",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i510338_3.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i510338_2.RAR"
+        }
+      ],
+      "semantic_text": "Licitación Abreviada A203422/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i510338"
+    },
+    {
+      "id": "i510340",
+      "titulo": "Licitación Abreviada A203358/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "objeto": "",
+      "fecha_publicacion": "31/12/2026 15:30",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "21/01/2027 10:30",
+      "acto_apertura": "21/01/2027 10:30",
+      "items": [],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i510340.html"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i510340_2.RAR"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 3",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i510340_3.pdf"
+        }
+      ],
+      "semantic_text": "Licitación Abreviada A203358/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i510340"
+    },
+    {
+      "id": "i510339",
+      "titulo": "Licitación Abreviada A200593/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "objeto": "",
+      "fecha_publicacion": "31/12/2026 15:30",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "20/01/2027 11:45",
+      "acto_apertura": "20/01/2027 11:45",
+      "items": [],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_i510339.html"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 3",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i510339_3.pdf"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 2",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_i510339_2.RAR"
+        }
+      ],
+      "semantic_text": "Licitación Abreviada A200593/2026 Intendencia de Montevideo | Intendencia de Montevideo",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i510339"
+    },
+    {
+      "id": "1396328",
+      "titulo": "Licitación Abreviada 27893/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "17/12/2026 23:35",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "05/01/2027 11:00",
+      "acto_apertura": "05/01/2027 11:00",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "CONTRATACION DE PERSONAL ADMINISTRATIVO",
+          "codigo_articulo": "76071"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1396328.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 0",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1396328_0.doc"
+        }
+      ],
+      "semantic_text": "Licitación Abreviada 27893/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CONTRATACION DE PERSONAL ADMINISTRATIVO",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1396328"
+    },
+    {
+      "id": "1398700",
+      "titulo": "Concurso de Precios 7770/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "29/12/2026 15:05",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "11/01/2027 11:30",
+      "acto_apertura": "11/01/2027 11:30",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "CONEXION DOMICILIARIA A LA RED DE DISTRIBUCION DE AGUA POTABLE",
+          "codigo_articulo": "68698"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "archivo adjunto/pliego",
+          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1398700.doc"
+        },
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 0",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1398700_0.pdf"
+        }
+      ],
+      "semantic_text": "Concurso de Precios 7770/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CONEXION DOMICILIARIA A LA RED DE DISTRIBUCION DE AGUA POTABLE",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398700"
+    },
+    {
+      "id": "1398694",
+      "titulo": "Compra Directa 90334/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
+      "objeto": "",
+      "fecha_publicacion": "29/12/2026 15:05",
+      "ultima_modificacion": "",
+      "recepcion_ofertas_hasta": "08/01/2027 11:00",
+      "acto_apertura": "",
+      "items": [
+        {
+          "numero": "1",
+          "descripcion": "CABLE BAJO GOMA",
+          "codigo_articulo": "1238"
+        },
+        {
+          "numero": "2",
+          "descripcion": "CABLE BAJO GOMA",
+          "codigo_articulo": "1238"
+        },
+        {
+          "numero": "3",
+          "descripcion": "CABLE BAJO GOMA",
+          "codigo_articulo": "1238"
+        },
+        {
+          "numero": "4",
+          "descripcion": "CABLE FLEXIBLE MULTIFILAR CON CUBIERTA DE CAUCHO SINTETICO",
+          "codigo_articulo": "9215"
+        },
+        {
+          "numero": "5",
+          "descripcion": "CABLE FORRADO SUPERPLASTICO",
+          "codigo_articulo": "12964"
+        },
+        {
+          "numero": "6",
+          "descripcion": "CABLE FORRADO SUPERPLASTICO",
+          "codigo_articulo": "12964"
+        },
+        {
+          "numero": "7",
+          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
+          "codigo_articulo": "65657"
+        },
+        {
+          "numero": "8",
+          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
+          "codigo_articulo": "65657"
+        },
+        {
+          "numero": "9",
+          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
+          "codigo_articulo": "65657"
+        },
+        {
+          "numero": "10",
+          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
+          "codigo_articulo": "65657"
+        }
+      ],
+      "adjuntos": [
+        {
+          "texto": "Archivo adjunto de la aclaración Nº 0",
+          "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1398694_0.doc"
+        }
+      ],
+      "semantic_text": "Compra Directa 90334/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CABLE BAJO GOMA | CABLE BAJO GOMA | CABLE BAJO GOMA | CABLE FLEXIBLE MULTIFILAR CON CUBIERTA DE CAUCHO SINTETICO | CABLE FORRADO SUPERPLASTICO | CABLE FORRADO SUPERPLASTICO | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
+      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398694"
+    },
+    {
       "id": "1399261",
       "titulo": "Compra Directa 90442/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
       "objeto": "",
@@ -13121,156 +13300,6 @@
           "numero": "70",
           "descripcion": "DULCE DE LECHE",
           "codigo_articulo": "172"
-        },
-        {
-          "numero": "71",
-          "descripcion": "DULCE DE LECHE",
-          "codigo_articulo": "172"
-        },
-        {
-          "numero": "72",
-          "descripcion": "DULCE DE LECHE",
-          "codigo_articulo": "172"
-        },
-        {
-          "numero": "73",
-          "descripcion": "DULCE DE LECHE",
-          "codigo_articulo": "172"
-        },
-        {
-          "numero": "74",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "75",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "76",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "77",
-          "descripcion": "DULCE DE MEMBRILLO",
-          "codigo_articulo": "180"
-        },
-        {
-          "numero": "78",
-          "descripcion": "DULCE DE ZAPALLO",
-          "codigo_articulo": "14027"
-        },
-        {
-          "numero": "79",
-          "descripcion": "DULCE DE ZAPALLO",
-          "codigo_articulo": "14027"
-        },
-        {
-          "numero": "80",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "81",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "82",
-          "descripcion": "DURAZNOS EN ALMIBAR",
-          "codigo_articulo": "152"
-        },
-        {
-          "numero": "83",
-          "descripcion": "EDULCORANTE (COMPRIMIDOS)",
-          "codigo_articulo": "16762"
-        },
-        {
-          "numero": "84",
-          "descripcion": "EDULCORANTE (POLVO)",
-          "codigo_articulo": "39889"
-        },
-        {
-          "numero": "85",
-          "descripcion": "EDULCORANTE (POLVO)",
-          "codigo_articulo": "39889"
-        },
-        {
-          "numero": "86",
-          "descripcion": "EDULCORANTE (SOLUCION)",
-          "codigo_articulo": "31357"
-        },
-        {
-          "numero": "87",
-          "descripcion": "EDULCORANTE (SOLUCION)",
-          "codigo_articulo": "31357"
-        },
-        {
-          "numero": "88",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "89",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "90",
-          "descripcion": "ENSALADA EN CONSERVA",
-          "codigo_articulo": "72925"
-        },
-        {
-          "numero": "91",
-          "descripcion": "ESENCIA DE VAINILLA",
-          "codigo_articulo": "161"
-        },
-        {
-          "numero": "92",
-          "descripcion": "EXTRACTO DE TOMATE (USO ALIMENTICIO)",
-          "codigo_articulo": "14009"
-        },
-        {
-          "numero": "93",
-          "descripcion": "GALLETA DE ARROZ",
-          "codigo_articulo": "26649"
-        },
-        {
-          "numero": "94",
-          "descripcion": "GALLETA DE HARINA DE ARROZ",
-          "codigo_articulo": "69611"
-        },
-        {
-          "numero": "95",
-          "descripcion": "GALLETA MALTEADA",
-          "codigo_articulo": "26767"
-        },
-        {
-          "numero": "96",
-          "descripcion": "GALLETA MALTEADA",
-          "codigo_articulo": "26767"
-        },
-        {
-          "numero": "97",
-          "descripcion": "GALLETA MARINA",
-          "codigo_articulo": "39423"
-        },
-        {
-          "numero": "98",
-          "descripcion": "GARBANZO (USO HUMANO)",
-          "codigo_articulo": "3483"
-        },
-        {
-          "numero": "99",
-          "descripcion": "GARBANZO (USO HUMANO)",
-          "codigo_articulo": "3483"
-        },
-        {
-          "numero": "100",
-          "descripcion": "HARINA DE MAIZ (USO HUMANO)",
-          "codigo_articulo": "148"
         }
       ],
       "adjuntos": [
@@ -13343,7 +13372,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1383872_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 5/2026 UACM - ARCE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITUNA | ADOBO | ADOBO | AJI MOLIDO | AJI MOLIDO | AJO Y PEREJIL DESECADO | ALMIDON DE MAIZ | ALMIDON DE MAIZ | ANANA EN ALMIBAR | ANANA EN ALMIBAR | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ATUN ELABORADO | ATUN ELABORADO | AVENA LAMINADA (USO HUMANO) | AVENA LAMINADA (USO HUMANO) | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR IMPALPABLE | AZUCAR IMPALPABLE | CACAO EN POLVO | CACAO EN POLVO | CACAO EN POLVO | CAFE | CAFE | CAFE | CAFE | CAFE DE MALTA | CAFE DE MALTA | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAPSULAS PARA MAQUINA DE CAFE | CANELA | CHAMPIÑON | CHOCLO DESGRANADO (USO HUMANO) | COCO RALLADO | COCOA | CONDIMENTO VERDE | CONDIMENTO VERDE | DULCE DE BATATA | DULCE DE BATATA | DULCE DE BATATA | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE MEMBRILLO | DULCE DE ZAPALLO | DULCE DE ZAPALLO | DURAZNOS EN ALMIBAR | DURAZNOS EN ALMIBAR | DURAZNOS EN ALMIBAR | EDULCORANTE (COMPRIMIDOS) | EDULCORANTE (POLVO) | EDULCORANTE (POLVO) | EDULCORANTE (SOLUCION) | EDULCORANTE (SOLUCION) | ENSALADA EN CONSERVA | ENSALADA EN CONSERVA | ENSALADA EN CONSERVA | ESENCIA DE VAINILLA | EXTRACTO DE TOMATE (USO ALIMENTICIO) | GALLETA DE ARROZ | GALLETA DE HARINA DE ARROZ | GALLETA MALTEADA | GALLETA MALTEADA | GALLETA MARINA | GARBANZO (USO HUMANO) | GARBANZO (USO HUMANO) | HARINA DE MAIZ (USO HUMANO)",
+      "semantic_text": "Convenio Marco 5/2026 UACM - ARCE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITE COMESTIBLE | ACEITUNA | ADOBO | ADOBO | AJI MOLIDO | AJI MOLIDO | AJO Y PEREJIL DESECADO | ALMIDON DE MAIZ | ALMIDON DE MAIZ | ANANA EN ALMIBAR | ANANA EN ALMIBAR | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARROZ (USO HUMANO) | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ARVEJA EN CONSERVA | ATUN ELABORADO | ATUN ELABORADO | AVENA LAMINADA (USO HUMANO) | AVENA LAMINADA (USO HUMANO) | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR BLANCO | AZUCAR IMPALPABLE | AZUCAR IMPALPABLE | CACAO EN POLVO | CACAO EN POLVO | CACAO EN POLVO | CAFE | CAFE | CAFE | CAFE | CAFE DE MALTA | CAFE DE MALTA | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAFE INSTANTANEO | CAPSULAS PARA MAQUINA DE CAFE | CANELA | CHAMPIÑON | CHOCLO DESGRANADO (USO HUMANO) | COCO RALLADO | COCOA | CONDIMENTO VERDE | CONDIMENTO VERDE | DULCE DE BATATA | DULCE DE BATATA | DULCE DE BATATA | DULCE DE LECHE | DULCE DE LECHE | DULCE DE LECHE",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1383872"
     },
     {
@@ -13872,196 +13901,6 @@
           "numero": "62",
           "descripcion": "PLATO LLANO",
           "codigo_articulo": "325"
-        },
-        {
-          "numero": "63",
-          "descripcion": "PLATO LLANO",
-          "codigo_articulo": "325"
-        },
-        {
-          "numero": "64",
-          "descripcion": "PLATO LLANO",
-          "codigo_articulo": "325"
-        },
-        {
-          "numero": "65",
-          "descripcion": "PLATO LLANO DESCARTABLE",
-          "codigo_articulo": "119374"
-        },
-        {
-          "numero": "66",
-          "descripcion": "PLATO LLANO DESCARTABLE",
-          "codigo_articulo": "119374"
-        },
-        {
-          "numero": "67",
-          "descripcion": "PLATO LLANO DESCARTABLE",
-          "codigo_articulo": "119374"
-        },
-        {
-          "numero": "68",
-          "descripcion": "RECIPIENTE DE PLASTICO CON TAPA",
-          "codigo_articulo": "906"
-        },
-        {
-          "numero": "69",
-          "descripcion": "RECIPIENTE DE PLASTICO CON TAPA",
-          "codigo_articulo": "906"
-        },
-        {
-          "numero": "70",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "71",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "72",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "73",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "74",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "75",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "76",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "77",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "78",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "79",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "80",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "81",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "82",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "83",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "84",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "85",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "86",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "87",
-          "descripcion": "RECIPIENTE GASTRONORM",
-          "codigo_articulo": "69176"
-        },
-        {
-          "numero": "88",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "89",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "90",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "91",
-          "descripcion": "RECIPIENTE ISOTERMICO PARA LIQUIDOS",
-          "codigo_articulo": "78024"
-        },
-        {
-          "numero": "92",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "93",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "94",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "95",
-          "descripcion": "SARTEN",
-          "codigo_articulo": "4527"
-        },
-        {
-          "numero": "96",
-          "descripcion": "TABLA DE COCINA",
-          "codigo_articulo": "27392"
-        },
-        {
-          "numero": "97",
-          "descripcion": "TABLA DE COCINA",
-          "codigo_articulo": "27392"
-        },
-        {
-          "numero": "98",
-          "descripcion": "TAZA PARA CAFE",
-          "codigo_articulo": "14317"
-        },
-        {
-          "numero": "99",
-          "descripcion": "TAZA PARA CAFE",
-          "codigo_articulo": "14317"
-        },
-        {
-          "numero": "100",
-          "descripcion": "TAZA PARA CAFE",
-          "codigo_articulo": "14317"
         }
       ],
       "adjuntos": [
@@ -14082,7 +13921,7 @@
           "url": "https://www.comprasestatales.gub.uy/Aclaraciones/aclar_llamado_1391338_0.pdf"
         }
       ],
-      "semantic_text": "Convenio Marco 9/2026 UACM - ARCE | BALANZA DE COCINA | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE PLASTICO RECTANGULAR | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | COLADOR FAMILIAR | COLADOR FAMILIAR | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUCHARA | CUCHILLA DE COCINA | CUCHILLO | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | JARRA DE PLASTICO | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO LLANO | PLATO LLANO | PLATO LLANO | PLATO LLANO | PLATO LLANO DESCARTABLE | PLATO LLANO DESCARTABLE | PLATO LLANO DESCARTABLE | RECIPIENTE DE PLASTICO CON TAPA | RECIPIENTE DE PLASTICO CON TAPA | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE GASTRONORM | RECIPIENTE ISOTERMICO PARA LIQUIDOS | RECIPIENTE ISOTERMICO PARA LIQUIDOS | RECIPIENTE ISOTERMICO PARA LIQUIDOS | RECIPIENTE ISOTERMICO PARA LIQUIDOS | SARTEN | SARTEN | SARTEN | SARTEN | TABLA DE COCINA | TABLA DE COCINA | TAZA PARA CAFE | TAZA PARA CAFE | TAZA PARA CAFE",
+      "semantic_text": "Convenio Marco 9/2026 UACM - ARCE | BALANZA DE COCINA | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ACERO INOXIDABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO CON TAPA DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE ESPUMA DE POLIESTIRENO DESCARTABLE | BANDEJA DE PLASTICO RECTANGULAR | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | CACEROLA DE ALUMINIO | COLADOR FAMILIAR | COLADOR FAMILIAR | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | COMPOTERA DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUBIERTO DESCARTABLE | CUCHARA | CUCHILLA DE COCINA | CUCHILLO | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | ESCURRIDOR DE VAJILLA | JARRA DE PLASTICO | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | MEZCLADOR DESCARTABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ACERO INOXIDABLE | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | OLLA DE ALUMINIO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO HONDO DESCARTABLE | PLATO LLANO | PLATO LLANO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1391338"
     },
     {
@@ -20373,75 +20212,6 @@
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398699"
     },
     {
-      "id": "1398761",
-      "titulo": "Compra por Excepción 1083/2026 Ministerio de Salud Pública | Dirección General de la Salud",
-      "objeto": "",
-      "fecha_publicacion": "29/12/2026 19:25",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "31/12/2026 19:30",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "AGUJA TRANSEPTAL CURVA",
-          "codigo_articulo": "17333"
-        },
-        {
-          "numero": "2",
-          "descripcion": "HONORARIO DE CONSULTA MEDICA - CARDIOLOGIA",
-          "codigo_articulo": "36144"
-        },
-        {
-          "numero": "3",
-          "descripcion": "ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-          "codigo_articulo": "74304"
-        },
-        {
-          "numero": "4",
-          "descripcion": "ECOCARDIOGRAMA TRANSESOFAGICO - ADULTO",
-          "codigo_articulo": "33214"
-        },
-        {
-          "numero": "5",
-          "descripcion": "SERVICIO DE INTERNACION EN CAMA DE CUIDADOS MODERADOS DE ADULTOS",
-          "codigo_articulo": "101158"
-        },
-        {
-          "numero": "6",
-          "descripcion": "ANGIOTOMOGRAFIA COMPUTARIZADA DE PULMON",
-          "codigo_articulo": "24205"
-        },
-        {
-          "numero": "7",
-          "descripcion": "VAINA DE PUNCION TRANSPETAL",
-          "codigo_articulo": "79209"
-        },
-        {
-          "numero": "8",
-          "descripcion": "CATETER DE ABLACION CON IRRIGACION",
-          "codigo_articulo": "101581"
-        },
-        {
-          "numero": "9",
-          "descripcion": "GUIA DE DIAGNOSTICO TEFLONADA",
-          "codigo_articulo": "19025"
-        },
-        {
-          "numero": "10",
-          "descripcion": "INTRODUCTOR",
-          "codigo_articulo": "19154"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pedido_1398761.pdf"
-        }
-      ],
-      "semantic_text": "Compra por Excepción 1083/2026 Ministerio de Salud Pública | Dirección General de la Salud | AGUJA TRANSEPTAL CURVA | HONORARIO DE CONSULTA MEDICA - CARDIOLOGIA | ARRENDAMIENTO DE SALA DE HEMODINAMIA | ECOCARDIOGRAMA TRANSESOFAGICO - ADULTO | SERVICIO DE INTERNACION EN CAMA DE CUIDADOS MODERADOS DE ADULTOS | ANGIOTOMOGRAFIA COMPUTARIZADA DE PULMON | VAINA DE PUNCION TRANSPETAL | CATETER DE ABLACION CON IRRIGACION | GUIA DE DIAGNOSTICO TEFLONADA | INTRODUCTOR",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398761"
-    },
-    {
       "id": "1398757",
       "titulo": "Compra Directa 744026/2026 Agencia Nacional de Vivienda | Agencia Nacional de Vivienda",
       "objeto": "",
@@ -20464,114 +20234,6 @@
       ],
       "semantic_text": "Compra Directa 744026/2026 Agencia Nacional de Vivienda | Agencia Nacional de Vivienda | ACONDICIONAMIENTO DE EDIFICIO",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398757"
-    },
-    {
-      "id": "1398759",
-      "titulo": "Compra por Excepción 1081/2026 Ministerio de Salud Pública | Dirección General de la Salud",
-      "objeto": "",
-      "fecha_publicacion": "29/12/2026 18:40",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "31/12/2026 18:40",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "CATETER ANGIOGRAFICO CARDIACO",
-          "codigo_articulo": "37552"
-        },
-        {
-          "numero": "2",
-          "descripcion": "CATETER DEFLECTABLE CUADRIPOLAR PARA ELECTROFISIOLOGIA",
-          "codigo_articulo": "79211"
-        },
-        {
-          "numero": "3",
-          "descripcion": "INTRODUCTOR",
-          "codigo_articulo": "19154"
-        },
-        {
-          "numero": "4",
-          "descripcion": "ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-          "codigo_articulo": "74304"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pedido_1398759.pdf"
-        }
-      ],
-      "semantic_text": "Compra por Excepción 1081/2026 Ministerio de Salud Pública | Dirección General de la Salud | CATETER ANGIOGRAFICO CARDIACO | CATETER DEFLECTABLE CUADRIPOLAR PARA ELECTROFISIOLOGIA | INTRODUCTOR | ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398759"
-    },
-    {
-      "id": "1398756",
-      "titulo": "Compra por Excepción 1080/2026 Ministerio de Salud Pública | Dirección General de la Salud",
-      "objeto": "",
-      "fecha_publicacion": "29/12/2026 18:05",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "31/12/2026 18:15",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "PARCHE CARDIOVASCULAR DE PTFE",
-          "codigo_articulo": "19860"
-        },
-        {
-          "numero": "2",
-          "descripcion": "HONORARIO DE CONSULTA MEDICA - CARDIOLOGIA",
-          "codigo_articulo": "36144"
-        },
-        {
-          "numero": "3",
-          "descripcion": "ARRENDAMIENTO DE SALA DE HEMODINAMIA",
-          "codigo_articulo": "74304"
-        },
-        {
-          "numero": "4",
-          "descripcion": "ECOCARDIOGRAMA TRANSESOFAGICO - ADULTO",
-          "codigo_articulo": "33214"
-        },
-        {
-          "numero": "5",
-          "descripcion": "SERVICIO DE INTERNACION EN CAMA DE CUIDADOS MODERADOS DE ADULTOS",
-          "codigo_articulo": "101158"
-        },
-        {
-          "numero": "6",
-          "descripcion": "ANGIOTOMOGRAFIA COMPUTARIZADA DE PULMON",
-          "codigo_articulo": "24205"
-        },
-        {
-          "numero": "7",
-          "descripcion": "VAINA DE PUNCION TRANSPETAL",
-          "codigo_articulo": "79209"
-        },
-        {
-          "numero": "8",
-          "descripcion": "CATETER DE ABLACION CON IRRIGACION",
-          "codigo_articulo": "101581"
-        },
-        {
-          "numero": "9",
-          "descripcion": "GUIA DE DIAGNOSTICO TEFLONADA",
-          "codigo_articulo": "19025"
-        },
-        {
-          "numero": "10",
-          "descripcion": "AGUJA TRANSEPTAL CURVA",
-          "codigo_articulo": "17333"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pedido_1398756.pdf"
-        }
-      ],
-      "semantic_text": "Compra por Excepción 1080/2026 Ministerio de Salud Pública | Dirección General de la Salud | PARCHE CARDIOVASCULAR DE PTFE | HONORARIO DE CONSULTA MEDICA - CARDIOLOGIA | ARRENDAMIENTO DE SALA DE HEMODINAMIA | ECOCARDIOGRAMA TRANSESOFAGICO - ADULTO | SERVICIO DE INTERNACION EN CAMA DE CUIDADOS MODERADOS DE ADULTOS | ANGIOTOMOGRAFIA COMPUTARIZADA DE PULMON | VAINA DE PUNCION TRANSPETAL | CATETER DE ABLACION CON IRRIGACION | GUIA DE DIAGNOSTICO TEFLONADA | AGUJA TRANSEPTAL CURVA",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398756"
     },
     {
       "id": "1398749",
@@ -21245,94 +20907,6 @@
       ],
       "semantic_text": "Licitación Abreviada 27660/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CONTRATACION DE EMPRESA PROVEEDORA DE PERSONAL",
       "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398701"
-    },
-    {
-      "id": "1398700",
-      "titulo": "Concurso de Precios 7770/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
-      "objeto": "",
-      "fecha_publicacion": "29/12/2026 15:05",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "11/01/2027 11:30",
-      "acto_apertura": "11/01/2027 11:30",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "CONEXION DOMICILIARIA A LA RED DE DISTRIBUCION DE AGUA POTABLE",
-          "codigo_articulo": "68698"
-        }
-      ],
-      "adjuntos": [
-        {
-          "texto": "archivo adjunto/pliego",
-          "url": "https://www.comprasestatales.gub.uy/Pliegos/pliego_1398700.doc"
-        }
-      ],
-      "semantic_text": "Concurso de Precios 7770/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CONEXION DOMICILIARIA A LA RED DE DISTRIBUCION DE AGUA POTABLE",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398700"
-    },
-    {
-      "id": "1398694",
-      "titulo": "Compra Directa 90334/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado",
-      "objeto": "",
-      "fecha_publicacion": "29/12/2026 15:05",
-      "ultima_modificacion": "",
-      "recepcion_ofertas_hasta": "08/01/2027 11:00",
-      "acto_apertura": "",
-      "items": [
-        {
-          "numero": "1",
-          "descripcion": "CABLE BAJO GOMA",
-          "codigo_articulo": "1238"
-        },
-        {
-          "numero": "2",
-          "descripcion": "CABLE BAJO GOMA",
-          "codigo_articulo": "1238"
-        },
-        {
-          "numero": "3",
-          "descripcion": "CABLE BAJO GOMA",
-          "codigo_articulo": "1238"
-        },
-        {
-          "numero": "4",
-          "descripcion": "CABLE FLEXIBLE MULTIFILAR CON CUBIERTA DE CAUCHO SINTETICO",
-          "codigo_articulo": "9215"
-        },
-        {
-          "numero": "5",
-          "descripcion": "CABLE FORRADO SUPERPLASTICO",
-          "codigo_articulo": "12964"
-        },
-        {
-          "numero": "6",
-          "descripcion": "CABLE FORRADO SUPERPLASTICO",
-          "codigo_articulo": "12964"
-        },
-        {
-          "numero": "7",
-          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
-          "codigo_articulo": "65657"
-        },
-        {
-          "numero": "8",
-          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
-          "codigo_articulo": "65657"
-        },
-        {
-          "numero": "9",
-          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
-          "codigo_articulo": "65657"
-        },
-        {
-          "numero": "10",
-          "descripcion": "CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
-          "codigo_articulo": "65657"
-        }
-      ],
-      "adjuntos": [],
-      "semantic_text": "Compra Directa 90334/2027 Administración de las Obras Sanitarias del Estado | Administración de las Obras Sanitarias del Estado | CABLE BAJO GOMA | CABLE BAJO GOMA | CABLE BAJO GOMA | CABLE FLEXIBLE MULTIFILAR CON CUBIERTA DE CAUCHO SINTETICO | CABLE FORRADO SUPERPLASTICO | CABLE FORRADO SUPERPLASTICO | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE | CABLE UNIPOLAR DE COBRE CON AISLACION XLPE",
-      "url_oficial": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1398694"
     },
     {
       "id": "1398552",
